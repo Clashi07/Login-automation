@@ -1,0 +1,20 @@
+# Core Testing Framework
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.5.0  # For parallel execution
+pytest-rerunfailures==13.0  # For flaky test retry
+pytest-timeout==2.2.0  # Timeout for tests
+
+# Selenium
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# Reporting
+allure-pytest==2.13.2
+
+# Utilities
+python-dotenv==1.0.0  # For environment variables
+faker==22.0.0  # For generating test data
+
+# Optional but recommended
+pytest-ordering==0.6  # Control test execution order
